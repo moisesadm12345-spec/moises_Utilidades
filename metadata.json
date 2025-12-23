@@ -1,0 +1,8 @@
+
+{
+  "name": "Moises Utilidades",
+  "description": "Gerenciamento de impressões 3D e marketplace de colecionáveis premium.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
